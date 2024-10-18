@@ -54,3 +54,9 @@ Compositora; trabalhou em várias faixas emocionantes, incluindo temas centrais 
 
 ### Final Fantasy VII Remake (2020)
 - Participação: Contribuições em algumas faixas reimaginadas, ajudando a trazer novos arranjos para uma trilha clássica.
+
+# Links
+
+- https://br.ign.com/final-fantasy-xv/121434/feature/lendaria-compositora-yoko-shimomura-afirma-ja-estar-compondo-trilha-sonora-para-kingdom-hearts-4
+- https://www.otakupt.com/jogos/yoko-shimomura-compositora-de-kingdom-hearts-e-street-fighter-distinguida-com-premio-carreira/
+- https://ensigame.com/pt/games/creators/yoko-shimomura
