@@ -2,6 +2,16 @@
  # Yoko Shimomura
 Yoko Shimomura é uma compositora japonesa de trilhas sonoras para videogames. É descrita como "a mais famosa compositora de videogames do mundo". Ela trabalha na indústria de jogos desde sua graduação no Colégio de Música de Osaka em 1988.
 
+## Empresas
+
+### Capcom
+ Empresa japonesa de Videogames famosa que criou uma franquia de Jogos como Devil May Cry 5, Capcom Fighting Collection e mais famosa sendo Resident Evil.
+
+### Square Enix
+ Editora de Videogames e entretenimento, já lançou franquias de RPG com Final Fantasy e Dragon Quest.
+
+# Trabalhos e Participações
+
 Conhecida principalmente por suas trilhas sonoras em videogames. Alguns dos principais trabalhos dela incluem:
 
 ## Final Fantasy XV (2016) 
