@@ -44,7 +44,7 @@ Tela 5:
 
  finalidade -> Essa tela é a última do aplicativo, contendo imagem dos personagens principais de algumas das obras que a Yoko participou, descrição dos personagens e também um botão que redireciona para a tela principal do aplicativo.
 
-Widgets utilizados -> image, Button, icon, Text.
+Widgets utilizados -> image, Button, icon, Text, Contêiner.
 
 ![Descrição](https://github.com/user-attachments/assets/6aab49e3-2ad5-4453-ac5e-1b9486659882)
 
