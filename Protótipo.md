@@ -19,6 +19,8 @@ Tela 2:
 
 Widgets utilizados -> Button, Text, image, icons.
 
+![Historia](https://github.com/user-attachments/assets/f11d41f9-3016-4618-998f-059eb0659f6b)
+
 ## Tela de Trabalhos que já fez
 Tela 3:
 
