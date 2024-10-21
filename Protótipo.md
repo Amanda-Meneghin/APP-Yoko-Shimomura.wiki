@@ -69,3 +69,5 @@ Widgets utilizados -> image, Button, icon, Text.
 - https://www.roxxenergy.com.br/blog/post/a-historia-e-o-legado-de-street-fighter-a-luta-que-definiu-geracoes
 
 - https://megamangame.fandom.com/pt-br/wiki/Capcom
+
+- https://canaltech.com.br/empresa/square-enix/
