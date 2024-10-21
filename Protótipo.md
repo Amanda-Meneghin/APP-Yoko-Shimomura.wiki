@@ -28,6 +28,8 @@ Tela 3:
  
 Widgets utilizados -> icons, Text, image, Button.
 
+![Trabalhos](https://github.com/user-attachments/assets/bff73f1f-54f2-43d6-a929-3350ef0393e8)
+
 ## Tela das Empresas em que trabalhou
 Tela 4:
 
