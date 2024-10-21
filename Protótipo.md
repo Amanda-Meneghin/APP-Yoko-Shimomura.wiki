@@ -67,3 +67,5 @@ Widgets utilizados -> image, Button, icon, Text.
 - https://blog.br.playstation.com/2016/11/22/tudo-que-voce-precisa-saber-sobre-final-fantasy-xv/#:~:text=A%20hist%C3%B3ria%20de%20Final%20Fantasy,pai%20Rei%20Regis%2C%20o%20Regalia.
 
 - https://www.roxxenergy.com.br/blog/post/a-historia-e-o-legado-de-street-fighter-a-luta-que-definiu-geracoes
+
+- https://megamangame.fandom.com/pt-br/wiki/Capcom
