@@ -8,7 +8,7 @@ Tela 1:
 
  finalidade -> tela inicial, contém os botões que levam às outras telas do aplicativo, também contém uma breve introdução visual do nosso aplicativo.
 
-Widgets utilizados -> Button, Text e icons.
+Widgets utilizados -> Button, Text e IconButton.
 
 ![Tela Inicial](https://github.com/user-attachments/assets/72a05b41-1d47-41af-b749-68ca73209d80)
 
@@ -17,7 +17,7 @@ Tela 2:
 
  finalidade -> apresenta a história da compositora Yoko Shimomura, com uma descrição e foto, também contém um botão que redireciona para a tela principal do aplicativo.
 
-Widgets utilizados -> Button, Text, image, icons.
+Widgets utilizados -> Button, Text, image, IconButton.
 
 ![Historia](https://github.com/user-attachments/assets/f11d41f9-3016-4618-998f-059eb0659f6b)
 
@@ -26,7 +26,7 @@ Tela 3:
 
  finalidade -> apresenta os trabalhos/obras que a Yoko Shimomura já participou, contém a descrição desses trabalhos e fotos das capas dos jogos, também contém um botão que redireciona para a tela principal do aplicativo.
  
-Widgets utilizados -> icons, Text, image, Button, e Contêiner.
+Widgets utilizados -> IconButton, Text, image, Button, e Contêiner.
 
 ![Trabalhos](https://github.com/user-attachments/assets/bff73f1f-54f2-43d6-a929-3350ef0393e8)
 
@@ -35,7 +35,7 @@ Tela 4:
 
  finalidade -> mostra as empresas que a Yoko já trabalhou e as logos dessas empresas, além de conter as logos das empresas, também contém um botão que redireciona para a tela principal do aplicativo.
 
-Widgets utilizados -> image, icon, Button, Text.
+Widgets utilizados -> image, IconButton, Button, Text.
 
 ![Empresas](https://github.com/user-attachments/assets/09e0106d-8d95-4a18-9de3-ccb6390a117a)
 
@@ -44,7 +44,7 @@ Tela 5:
 
  finalidade -> Essa tela é a última do aplicativo, contendo imagem dos personagens principais de algumas das obras que a Yoko participou, descrição dos personagens e também um botão que redireciona para a tela principal do aplicativo.
 
-Widgets utilizados -> image, Button, icon, Text.
+Widgets utilizados -> image, Button, IconButton, Text.
 
 ![PersonagensAPP](https://github.com/user-attachments/assets/57bf5380-f3fb-43e0-ba5b-238be8cd6384)
 
@@ -54,6 +54,17 @@ Widgets utilizados -> image, Button, icon, Text.
 
 # Elementos Visuais
 
+## Image
+- Usado para exibir imagens, onde no caso iremos usar image.asset, imagens que estarão dentro de uma pasta do projeto para colocar no aplicativo.
+
+## IconButton
+- Um botão de ícone, uma imagem impressa em um widget que reage aos toques, usaremos como um botão para voltar para a tela de inicio.
+
+## Text 
+- Usado para uma sequência de textos, podendo ser estilizado de muitas formas como mudar a fonte, o tamanho e a cor, usaremos para apresentar as informações no aplicativo.
+
+## Container
+- Usado para criar uma Box, podendo alterar sua cor de fundo e a borda de diferentes formas, usaremos para colocar informações do aplicativo dentro dele.
 
 # Referencias 
 - https://gauchazh.clicrbs.com.br/tecnologia/noticia/2022/08/street-fighter-35-anos-relembre-os-principais-personagens-e-jogos-da-franquia-cl6p6xw68000g017rvdygfyh4.html#:~:text=Chun%2DLi%20estreou%20em%20Street,luta%20para%20ganhar%20reconhecimento%20popular.&text=Chun%20Li%20teve%20o%20pai,a%20morte%20do%20querido%20pai.
