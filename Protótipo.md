@@ -48,6 +48,10 @@ Widgets utilizados -> image, Button, icon, Text.
 
 ![PersonagensAPP](https://github.com/user-attachments/assets/57bf5380-f3fb-43e0-ba5b-238be8cd6384)
 
+# Diagrama
+
+![Diagrama](https://github.com/user-attachments/assets/99e18908-6b14-45b2-b62d-cbdf427f4478)
+
 # Referencias 
 - https://gauchazh.clicrbs.com.br/tecnologia/noticia/2022/08/street-fighter-35-anos-relembre-os-principais-personagens-e-jogos-da-franquia-cl6p6xw68000g017rvdygfyh4.html#:~:text=Chun%2DLi%20estreou%20em%20Street,luta%20para%20ganhar%20reconhecimento%20popular.&text=Chun%20Li%20teve%20o%20pai,a%20morte%20do%20querido%20pai.
 
@@ -60,7 +64,3 @@ Widgets utilizados -> image, Button, icon, Text.
 - https://blog.br.playstation.com/2016/11/22/tudo-que-voce-precisa-saber-sobre-final-fantasy-xv/#:~:text=A%20hist%C3%B3ria%20de%20Final%20Fantasy,pai%20Rei%20Regis%2C%20o%20Regalia.
 
 - https://www.roxxenergy.com.br/blog/post/a-historia-e-o-legado-de-street-fighter-a-luta-que-definiu-geracoes
-
-# Diagrama
-
-![Diagrama](https://github.com/user-attachments/assets/99e18908-6b14-45b2-b62d-cbdf427f4478)
