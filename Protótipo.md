@@ -10,7 +10,7 @@ Tela 1:
 
 Widgets utilizados -> Button, Text e icons.
 
-![Captura de tela 2024-10-21 081753](https://github.com/user-attachments/assets/b20f2630-7e3b-43b4-a5dd-4d3b7d062104)
+![Tela Inicial](https://github.com/user-attachments/assets/72a05b41-1d47-41af-b749-68ca73209d80)
 
 ## Tela da Historia da Yoko Shimomura
 Tela 2:
