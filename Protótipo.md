@@ -48,4 +48,6 @@ Widgets utilizados -> image, Button, icon, Text.
 - https://finalfantasy.fandom.com/pt-br/wiki/Noctis_Lucis_Caelum
 
 - https://parasite-eve.fandom.com/pt-br/wiki/Parasite_Eve
+
+- https://tkoc.fandom.com/pt-br/wiki/Categoria:Kingdom_Hearts
  
