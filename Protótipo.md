@@ -50,7 +50,7 @@ Widgets utilizados -> image, Button, icon, Text.
 
 # Diagrama
 
-![Diagrama](https://github.com/user-attachments/assets/99e18908-6b14-45b2-b62d-cbdf427f4478)
+![Diagrama1](https://github.com/user-attachments/assets/9e540999-c669-46db-b755-f96a38ae5cd1)
 
 # Elementos Visuais
 
