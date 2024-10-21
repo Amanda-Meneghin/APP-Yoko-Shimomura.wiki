@@ -63,5 +63,4 @@ Widgets utilizados -> image, Button, icon, Text.
 
 # Diagrama
 
-
- 
+![Diagrama](https://github.com/user-attachments/assets/99e18908-6b14-45b2-b62d-cbdf427f4478)
