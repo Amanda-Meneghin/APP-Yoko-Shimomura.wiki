@@ -26,7 +26,7 @@ Tela 3:
 
  finalidade -> apresenta os trabalhos/obras que a Yoko Shimomura já participou, contém a descrição desses trabalhos e fotos das capas dos jogos, também contém um botão que redireciona para a tela principal do aplicativo.
  
-Widgets utilizados -> icons, Text, image, Button.
+Widgets utilizados -> icons, Text, image, Button, e Contêiner.
 
 ![Trabalhos](https://github.com/user-attachments/assets/bff73f1f-54f2-43d6-a929-3350ef0393e8)
 
