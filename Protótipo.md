@@ -28,7 +28,7 @@ Tela 3:
  
 Widgets utilizados -> IconButton, Text, image, Button, e Contêiner.
 
-![Trabalhos](https://github.com/user-attachments/assets/bff73f1f-54f2-43d6-a929-3350ef0393e8)
+![Trabalhos](https://github.com/user-attachments/assets/217826b0-4535-4bdd-9e8d-d48d3ceeb333)
 
 ## Tela das Empresas em que trabalhou
 Tela 4:
@@ -37,7 +37,9 @@ Tela 4:
 
 Widgets utilizados -> image, IconButton, Button, Text.
 
-![Empresas](https://github.com/user-attachments/assets/09e0106d-8d95-4a18-9de3-ccb6390a117a)
+![Empresa1](https://github.com/user-attachments/assets/bdf6ca4d-11c7-4978-927b-3ffbcd4a4753)
+![Empresa2](https://github.com/user-attachments/assets/8b64a7f8-1658-41f6-a2b7-0fb4942cdf38)
+![Empresa3](https://github.com/user-attachments/assets/a3434d0d-fdfa-4bae-9314-94091d4e2b7a)
 
 ## Tela da descrição dos personagens dos jogos
 Tela 5:
@@ -46,7 +48,7 @@ Tela 5:
 
 Widgets utilizados -> image, Button, IconButton, Text.
 
-![PersonagensAPP](https://github.com/user-attachments/assets/57bf5380-f3fb-43e0-ba5b-238be8cd6384)
+![Descrição](https://github.com/user-attachments/assets/c1f96815-f9cc-46fc-bd65-04ceeb7bd6c7)
 
 # Diagrama
 
