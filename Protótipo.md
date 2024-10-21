@@ -52,6 +52,9 @@ Widgets utilizados -> image, Button, icon, Text.
 
 ![Diagrama](https://github.com/user-attachments/assets/99e18908-6b14-45b2-b62d-cbdf427f4478)
 
+# Elementos Visuais
+
+
 # Referencias 
 - https://gauchazh.clicrbs.com.br/tecnologia/noticia/2022/08/street-fighter-35-anos-relembre-os-principais-personagens-e-jogos-da-franquia-cl6p6xw68000g017rvdygfyh4.html#:~:text=Chun%2DLi%20estreou%20em%20Street,luta%20para%20ganhar%20reconhecimento%20popular.&text=Chun%20Li%20teve%20o%20pai,a%20morte%20do%20querido%20pai.
 
