@@ -37,6 +37,8 @@ Tela 4:
 
 Widgets utilizados -> image, icon, Button, Text.
 
+![Empresas](https://github.com/user-attachments/assets/09e0106d-8d95-4a18-9de3-ccb6390a117a)
+
 ## Tela da descrição dos personagens dos jogos
 Tela 5:
 
