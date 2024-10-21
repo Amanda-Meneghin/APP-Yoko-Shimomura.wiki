@@ -50,4 +50,6 @@ Widgets utilizados -> image, Button, icon, Text.
 - https://parasite-eve.fandom.com/pt-br/wiki/Parasite_Eve
 
 - https://tkoc.fandom.com/pt-br/wiki/Categoria:Kingdom_Hearts
+
+- https://blog.br.playstation.com/2016/11/22/tudo-que-voce-precisa-saber-sobre-final-fantasy-xv/#:~:text=A%20hist%C3%B3ria%20de%20Final%20Fantasy,pai%20Rei%20Regis%2C%20o%20Regalia.
  
