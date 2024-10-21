@@ -4,18 +4,41 @@
 # Telas
 
 ## Tela Inicial
+Tela 1:
+
+ finalidade -> tela inicial, contém os botões que levam às outras telas do aplicativo, também contém uma breve introdução visual do nosso aplicativo.
+
+Widgets utilizados -> Button, Text e icons.
 
 ## Tela da Historia da Yoko Shimomura
+Tela 2:
+
+ finalidade -> apresenta a história da compositora Yoko Shimomura, com uma descrição e foto, também contém um botão que redireciona para a tela principal do aplicativo.
+
+Widgets utilizados -> Button, Text, image, icons.
 
 ## Tela de Trabalhos que já fez
+Tela 3:
+
+ finalidade -> apresenta os trabalhos/obras que a Yoko Shimomura já participou, contém a descrição desses trabalhos e fotos das capas dos jogos, também contém um botão que redireciona para a tela principal do aplicativo.
+ 
+Widgets utilizados -> icons, Text, image, Button.
 
 ## Tela das Empresas em que trabalhou
+Tela 4:
+
+ finalidade -> mostra as empresas que a Yoko já trabalhou e as logos dessas empresas, além de conter as logos das empresas, também contém um botão que redireciona para a tela principal do aplicativo.
+
+Widgets utilizados -> image, icon, Button, Text.
 
 ## Tela da descrição dos personagens dos jogos
+Tela 5:
+
+ finalidade -> Essa tela é a última do aplicativo, contendo imagem dos personagens principais de algumas das obras que a Yoko participou, descrição dos personagens e também um botão que redireciona para a tela principal do aplicativo.
+
+Widgets utilizados -> image, Button, icon, Text.
 
 # Referencias 
 - https://gauchazh.clicrbs.com.br/tecnologia/noticia/2022/08/street-fighter-35-anos-relembre-os-principais-personagens-e-jogos-da-franquia-cl6p6xw68000g017rvdygfyh4.html#:~:text=Chun%2DLi%20estreou%20em%20Street,luta%20para%20ganhar%20reconhecimento%20popular.&text=Chun%20Li%20teve%20o%20pai,a%20morte%20do%20querido%20pai.
-
-- https://parasite-eve.fandom.com/pt-br/wiki/Aya_Brea
 
  
