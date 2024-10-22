@@ -48,7 +48,7 @@ Tela 5:
 
 Widgets utilizados -> image, Button, IconButton, Text.
 
-![Descrição](https://github.com/user-attachments/assets/c1f96815-f9cc-46fc-bd65-04ceeb7bd6c7)
+![Captura de tela 2024-10-22 080755](https://github.com/user-attachments/assets/e4771efa-7330-43fe-9ba0-6ae76f06cad8)
 
 # Diagrama
 
