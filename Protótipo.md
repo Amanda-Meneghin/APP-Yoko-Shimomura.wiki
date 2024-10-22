@@ -8,7 +8,7 @@ Tela 1:
 
  finalidade -> tela inicial, contém os botões que levam às outras telas do aplicativo, também contém uma breve introdução visual do nosso aplicativo.
 
-Widgets utilizados -> Button, Text e IconButton.
+Widgets utilizados -> Button, Text e IconButton e Icon.
 
 ![TelaInicial](https://github.com/user-attachments/assets/00ed8189-d0e9-4ce9-9a1a-093b5d03c4c5)
 
@@ -17,7 +17,7 @@ Tela 2:
 
  finalidade -> apresenta a história da compositora Yoko Shimomura, com uma descrição e foto, também contém um botão que redireciona para a tela principal do aplicativo.
 
-Widgets utilizados -> Button, Text, image, IconButton.
+Widgets utilizados -> Button, Text, image, IconButton, Icon.
 
 ![Historia](https://github.com/user-attachments/assets/f11d41f9-3016-4618-998f-059eb0659f6b)
 
@@ -26,7 +26,7 @@ Tela 3:
 
  finalidade -> apresenta os trabalhos/obras que a Yoko Shimomura já participou, contém a descrição desses trabalhos e fotos das capas dos jogos, também contém um botão que redireciona para a tela principal do aplicativo.
  
-Widgets utilizados -> IconButton, Text, image, Button, e Contêiner.
+Widgets utilizados -> IconButton, Text, image, Button, Contêiner e Icon.
 
 ![Trabalhos](https://github.com/user-attachments/assets/217826b0-4535-4bdd-9e8d-d48d3ceeb333)
 
@@ -35,7 +35,7 @@ Tela 4:
 
  finalidade -> mostra as empresas que a Yoko já trabalhou e as logos dessas empresas, além de conter as logos das empresas, também contém um botão que redireciona para a tela principal do aplicativo.
 
-Widgets utilizados -> image, IconButton, Button, Text.
+Widgets utilizados -> image, IconButton, Button, Text e Icon.
 
 ![Empresa1](https://github.com/user-attachments/assets/bdf6ca4d-11c7-4978-927b-3ffbcd4a4753)
 ![Empresa2](https://github.com/user-attachments/assets/8b64a7f8-1658-41f6-a2b7-0fb4942cdf38)
@@ -46,7 +46,7 @@ Tela 5:
 
  finalidade -> Essa tela é a última do aplicativo, contendo imagem dos personagens principais de algumas das obras que a Yoko participou, descrição dos personagens e também um botão que redireciona para a tela principal do aplicativo.
 
-Widgets utilizados -> image, Button, IconButton, Text.
+Widgets utilizados -> image, Button, IconButton, Text  e Icon.
 
 ![Captura de tela 2024-10-22 080755](https://github.com/user-attachments/assets/e4771efa-7330-43fe-9ba0-6ae76f06cad8)
 
