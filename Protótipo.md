@@ -29,6 +29,10 @@ Tela 3:
 Widgets utilizados -> IconButton, Text, image, Button, Contêiner e Icon.
 
 ![Trabalhos](https://github.com/user-attachments/assets/217826b0-4535-4bdd-9e8d-d48d3ceeb333)
+![Trabalhos2](https://github.com/user-attachments/assets/1748a4fa-9dd1-466c-8ede-de16e053c431)
+![Trabalhos3](https://github.com/user-attachments/assets/7617758a-7207-4a40-84cc-a4a0e416a73b)
+![Trabalhos4](https://github.com/user-attachments/assets/f7c4e945-14ce-4002-acbb-18833adcfbcb)
+![Trabalhos5](https://github.com/user-attachments/assets/5f525dfa-5655-4c26-a470-a4b650e570e7)
 
 ## Tela das Empresas em que trabalhou
 Tela 4:
