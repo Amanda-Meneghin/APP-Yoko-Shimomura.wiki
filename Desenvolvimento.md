@@ -54,6 +54,7 @@
 ![Captura de Tela (316)](https://github.com/user-attachments/assets/248038e0-f451-4119-8ff1-9c49648b6599)
 
 ## Tela de Descrição de Personagens
+- Nessa tela, os dois códigos juntos criam uma interface que exibe informações sobre os personagens, onde mostra uma breve descrição de cada um deles.
 
 ### CharacterScreen
 - O código exibi uma lista de personagens, com imagem, nome e descrição. O uso de ListView.builder permite que a lista seja construída de forma dinâmica, onde todas as informações dos personagens estão dentro de um Container estilizado.
