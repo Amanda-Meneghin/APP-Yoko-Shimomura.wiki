@@ -3,6 +3,7 @@
 ## Tela Inicial
 
 ### main dart
+- A tela inicial apresenta botões para navegar entre diferentes telas relacionadas a Yoko Shimomura, como "História", "Trabalhos", "Empresas" e "Descrição dos Personagens". Cada botão foi configurado usando dados da classe AppData, que armazena o título do aplicativo e uma lista de botões, cada um vinculado a uma rota específica. O aplicativo utiliza MaterialApp para definir a navegação entre as telas e inclui uma função para abrir o site oficial de Yoko Shimomura usando a biblioteca url_launcher.
 
 ![Captura de Tela (296)](https://github.com/user-attachments/assets/51cd36ff-1283-4850-b4df-59ca28bb7a20)
 ![Captura de Tela (297)](https://github.com/user-attachments/assets/95c3ea1d-b03b-4fc7-8d29-a6e590084cea)
@@ -10,6 +11,7 @@
 ![Captura de Tela (299)](https://github.com/user-attachments/assets/9d2b0618-8fa6-43a1-8a86-1b46eadb7090)
 
 ## Tela de História
+- A tela HistoryScreen, é composta por um AppBar estilizado e um corpo que contém a imagem da compositora, apresentada em um CircleAvatar, seguida por um contêiner decorativo que exibe seu nome e biografia. A estrutura é organizada usando widgets de layout como Column, Container, e SizedBox para organizar os elementos.
 
 ### HistoryScreen 
 
@@ -19,6 +21,7 @@
 
 
 ## Tela de Trabalhos
+- A tela WorksScreen utiliza a classe Work para armazenar dados sobre cada jogo, incluindo título, descrição, empresa criadora, data de lançamento, plataformas e uma imagem associada, onde são mantidos em uma lista chamada worksList. A tela WorksScreen, permite a navegação entre os jogos usando botões de seta para avançar e retroceder, atualizando o índice atual (currentIndex) conforme o usuário interage. A interface exibe uma imagem do jogo, título, descrição e informações adicionais em um contêiner estilizado, com o layout estruturado usando widgets como Column, Row, Container, e IconButton.
 
 ### WorksScreen
 
@@ -30,6 +33,7 @@
 ![Captura de Tela (309)](https://github.com/user-attachments/assets/ead5d1e5-1234-4089-ba86-326d432865ff)
 
 ## Tela de Empresas
+- 
 
 ### CompaniesScreen
 
