@@ -2,7 +2,7 @@
 
 ## Tela Inicial
 
-### main dart
+### main.dart
 - A tela inicial apresenta botões para navegar entre diferentes telas relacionadas a Yoko Shimomura, como "História", "Trabalhos", "Empresas" e "Descrição dos Personagens". Cada botão foi configurado usando dados da classe AppData, que armazena o título do aplicativo e uma lista de botões, cada um vinculado a uma rota específica. O aplicativo utiliza MaterialApp para definir a navegação entre as telas e inclui uma função para abrir o site oficial de Yoko Shimomura usando a biblioteca url_launcher.
 
 ![Captura de Tela (296)](https://github.com/user-attachments/assets/51cd36ff-1283-4850-b4df-59ca28bb7a20)
@@ -13,7 +13,7 @@
 ## Tela de História
 - A tela HistoryScreen, é composta por um AppBar estilizado e um corpo que contém a imagem da compositora, apresentada em um CircleAvatar, seguida por um contêiner decorativo que exibe seu nome e biografia. A estrutura é organizada usando widgets de layout como Column, Container, e SizedBox para organizar os elementos.
 
-### HistoryScreen 
+### HistoryScreen.dart 
 
 ![Captura de Tela (300)](https://github.com/user-attachments/assets/fde97251-4bb2-43c1-8740-6fac88ebf1c9)
 ![Captura de Tela (301)](https://github.com/user-attachments/assets/d3294864-1378-47a6-96a9-194783db003f)
@@ -23,7 +23,7 @@
 ## Tela de Trabalhos
 - A tela WorksScreen utiliza a classe Work para armazenar dados sobre cada jogo, incluindo título, descrição, empresa criadora, data de lançamento, plataformas e uma imagem associada, onde são mantidos em uma lista chamada worksList. A tela WorksScreen, permite a navegação entre os jogos usando botões de seta para avançar e retroceder, atualizando o índice atual (currentIndex) conforme o usuário interage. A interface exibe uma imagem do jogo, título, descrição e informações adicionais em um contêiner estilizado, com o layout estruturado usando widgets como Column, Row, Container, e IconButton.
 
-### WorksScreen
+### WorksScreen.dart
 
 ![Captura de Tela (303)](https://github.com/user-attachments/assets/84587757-9342-4a6a-a76a-9a06df913092)
 ![Captura de Tela (310)](https://github.com/user-attachments/assets/ae074eb8-898f-465e-b252-90618bd3b342)
@@ -35,19 +35,19 @@
 ## Tela de Empresas
 - Nessa tela, os três códigos juntos criam uma interface que exibe informações sobre empresas e seus trabalhos, focando na compositora Yoko Shimomura. A navegação entre as telas permite ao usuário visualizar informações sobre as empresas e acessar detalhes específicos de cada uma, onde a tela de trabalhos também está conectada, permitindo acessar os jogos relacionados a Yoko Shimomura.
 
-### CompaniesScreen
+### CompaniesScreen.dart
 - O código cria uma tela com navegação entre diferentes telas, permitindo o usuário para que ele acesse informações mais detalhadas sobre as empresas e seus jogos. A utilização de GestureDetector e Navigator.push permite que o usuário interaja com os elementos e navegue pelas telas.
 
 ![Captura de Tela (311)](https://github.com/user-attachments/assets/58f0f9e0-28d0-487d-8a6f-34cb6010ef5f)
 ![Captura de Tela (312)](https://github.com/user-attachments/assets/2b76870a-a098-4502-b169-1c4f816da152)
 ![Captura de Tela (313)](https://github.com/user-attachments/assets/606e05d8-75b4-414d-bbd4-6669f59554d4)
 
-### company dart 
+### company.dart 
 - Este código é utilizado para instanciar os dados de empresas. As instâncias são criadas para serem utilizadas em telas como a CompanyDetailsScreen, onde as informações podem ser apresentadas de forma interativa.
 
 ![Captura de Tela (314)](https://github.com/user-attachments/assets/3285f7d3-aa23-476f-9d36-856041a359de)
 
-### CompanyDetailsScreen
+### CompanyDetailsScreen.dart
 - Este código cria uma tela interativa que exibe os detalhes das empresas, incluindo a logo e duas descrições em um layout simples. Ele utiliza recursos como navegação entre telas, widgets de layout como Container e Text
 
 ![Captura de Tela (315)](https://github.com/user-attachments/assets/a240de15-69ae-4ef1-aea3-7a656309f0f8)
@@ -56,14 +56,14 @@
 ## Tela de Descrição de Personagens
 - Nessa tela, os dois códigos juntos criam uma interface que exibe informações sobre os personagens, onde mostra uma breve descrição de cada um deles.
 
-### CharacterScreen
+### CharacterScreen.dart
 - O código exibi uma lista de personagens, com imagem, nome e descrição. O uso de ListView.builder permite que a lista seja construída de forma dinâmica, onde todas as informações dos personagens estão dentro de um Container estilizado.
 
 ![Captura de Tela (317)](https://github.com/user-attachments/assets/9ca41fa4-0752-453c-b7ba-d213f3f6cc78)
 ![Captura de Tela (318)](https://github.com/user-attachments/assets/a8d47aee-9bfc-48a3-af42-3bc5ea1e7090)
 ![Captura de Tela (319)](https://github.com/user-attachments/assets/2aeace06-7e76-42a5-a428-5ae4abaa481a)
 
-### Character dart
+### Character.dart
 - Neste código são armazenadas as informações dos personagens sendo seu nome, descrição e URL da imagem. Ele também cria uma lista chamada characters contendo instâncias de Character, cada uma representando um personagem específico com suas descrições e imagens associadas.
 
 ![Captura de Tela (320)](https://github.com/user-attachments/assets/f937b91c-1aa7-454c-8ecf-63dd96301a10)
