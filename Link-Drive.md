@@ -1,4 +1,4 @@
-# Link do Drive(100% pronto)
+# Link do Drive
 
 - https://drive.google.com/drive/folders/15TX_6eF37yAZxatXWrBJpiXzepphCh2k?usp=sharing
 
